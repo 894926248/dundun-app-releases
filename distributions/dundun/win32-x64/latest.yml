@@ -1,12 +1,11 @@
-version: 2.0.40
-sourceRevision: d437d1f338cb539a001d1b038d6f747feeb814fb
+version: 2.0.41
 distributionId: dundun
 appId: space.dundun.desktop
 platform: win32-x64
 files:
-  - url: https://github.com/894926248/dundun-app-releases/releases/download/dundun-v2.0.40/dundun-2.0.40-Windows-x64-Setup.exe
-    sha512: A6ySFM6kkqvecT1qR6t+guQ0rHmxXntwj3iD0TX2XwxbeG9Q1C1qMSgNsi0WSTw31tqCljV3iPnE8QmDngrUyA==
-    size: 313173243
-path: https://github.com/894926248/dundun-app-releases/releases/download/dundun-v2.0.40/dundun-2.0.40-Windows-x64-Setup.exe
-sha512: A6ySFM6kkqvecT1qR6t+guQ0rHmxXntwj3iD0TX2XwxbeG9Q1C1qMSgNsi0WSTw31tqCljV3iPnE8QmDngrUyA==
-releaseDate: 2026-11-27T04:24:22.2110016Z
+  - url: https://github.com/894926248/dundun-app-releases/releases/download/dundun-v2.0.41/dundun-2.0.41-Windows-x64-Setup.exe
+    sha512: uYKA9nJS3KRvoNpdSvsylU6QY8TrAmIX9UffD0bN/qxrWLTRkUU1WDsTVKOLjccooGfe8ZJzvaAqTaovAkSvcw==
+    size: 315621392
+path: https://github.com/894926248/dundun-app-releases/releases/download/dundun-v2.0.41/dundun-2.0.41-Windows-x64-Setup.exe
+sha512: uYKA9nJS3KRvoNpdSvsylU6QY8TrAmIX9UffD0bN/qxrWLTRkUU1WDsTVKOLjccooGfe8ZJzvaAqTaovAkSvcw==
+releaseDate: 2026-11-30T16:44:20.951Z
